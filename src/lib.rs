@@ -1,4 +1,5 @@
 pub use itertools::{Either, Itertools};
+pub use pathfinding::prelude::dijkstra;
 pub use regex::Regex;
 pub use std::{
     collections::{HashMap, HashSet},
