@@ -2,7 +2,7 @@ pub use itertools::{Either, Itertools};
 pub use pathfinding::prelude::dijkstra;
 pub use regex::Regex;
 pub use std::{
-    collections::{BTreeSet, HashMap, HashSet},
+    collections::{BTreeMap, BTreeSet, HashMap, HashSet},
     fs,
 };
 pub use vek::Vec2;
