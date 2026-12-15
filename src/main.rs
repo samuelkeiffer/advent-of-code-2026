@@ -2,5 +2,5 @@
 use advent_of_code_2026::days::*;
 
 fn main() {
-    day10::run();
+    day11::run();
 }
